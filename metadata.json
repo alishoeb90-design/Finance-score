@@ -1,0 +1,6 @@
+{
+  "name": "Salary Decision Engine",
+  "description": "A rule-based personal finance decision engine in Indian Rupees (₹) with financial health scoring, Car/House/Phone affordability checks, and side-by-side comparisons stored locally.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
